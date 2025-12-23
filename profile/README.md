@@ -38,7 +38,7 @@ git submodule add https://github.com/EngXMax/engxmax.git .ai-context
 
 Your AI assistant now follows your standards.
 
-**Early access** → [hello@engxmax.com](mailto:hello@engxmax.com)
+**Early access** → [burhan@engxmax.com](mailto:burhan@engxmax.com)
 
 ---
 
